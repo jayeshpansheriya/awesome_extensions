@@ -5,7 +5,8 @@
 [![popularity](https://img.shields.io/pub/popularity/awesome_extensions)](https://pub.dev/packages/awesome_extensions/score)
 [![pub points](https://img.shields.io/pub/points/awesome_extensions)](https://pub.dev/packages/awesome_extensions/score)
 
-![Awesome Extensions](flutter_extension.png)
+<img width="1254" height="1254" alt="Awesome Extensions Tech Logo" src="https://github.com/user-attachments/assets/c1ecf566-edde-40aa-87f1-226ff0f53245" />
+
 
 ## Let's get started 💪
 
