@@ -6,7 +6,7 @@ import 'package:example/shimmer_effect.dart';
 import 'package:example/spacing_ext.dart';
 import 'package:example/text_data.dart';
 import 'package:example/widget_ext.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   // Here we set the URL strategy for our web app.

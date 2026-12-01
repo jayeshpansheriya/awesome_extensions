@@ -75,7 +75,11 @@ build/
 !**/ios/**/default.pbxuser
 !**/ios/**/default.perspectivev3
 
+# FVM Version Cache (keep fvm_config.json tracked)
+!.fvm/fvm_config.json
+
+# Library packages should not commit the root lockfile; example may keep its own.
+/pubspec.lock
+
 # FVM Version Cache
 .fvm/
-
-pubspec.lock

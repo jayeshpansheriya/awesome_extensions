@@ -2,7 +2,7 @@ import 'dart:developer';
 
 import 'package:awesome_extensions/awesome_extensions_dart.dart';
 import 'package:awesome_extensions/awesome_extensions_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class WidgetExt extends StatelessWidget {
   const WidgetExt({super.key});

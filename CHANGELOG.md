@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0] - 2026-12-01
+### Changed
+- **Flutter 3.50.1 Alignment**: Raised minimum SDK requirements to Dart 3.14.0 and Flutter 3.50.0.
+- **Material / Cupertino Migration**: Migrated imports from `package:flutter/material.dart` and `package:flutter/cupertino.dart` to `material_ui` (`^1.12.0`) and `cupertino_ui` (`^1.1.7`).
+- **Example Android Toolchain**: Updated Gradle to 9.5.0, Android Gradle Plugin to 9.3.1, and Kotlin to 2.4.20, with AGP 9 compatibility flags (`android.newDsl=false`, `android.builtInKotlin=false`).
+- **Example Apple Targets**: Raised iOS deployment target to 15.0 and macOS deployment target to 12.0 (SPM embedding retained; no CocoaPods).
+
 ## [2.1.2] - 2026-10-19
 ### Added
 - **Spacing Theme Extension**: Added `SpacingTheme` (`ThemeExtension`) with standard, spacious, and custom presets (`xs`–`xl`), plus `BuildContext` accessors (`spacingTheme`, `spacingXs`, `spacingSm`, `spacingMd`, `spacingLg`, `spacingXl`) for consistent app-wide spacing.
