@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A theme extension that defines spacing values for different sizes. Can be used to maintain consistent spacing throughout the app.
 /// Overwrite by providing custom values in the constructor.

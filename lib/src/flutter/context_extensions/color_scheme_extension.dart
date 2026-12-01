@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension ColorSchemeExt on BuildContext {
   /// performs a simple [Theme.of(context).colorScheme] action and returns given [colorScheme]
